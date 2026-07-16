@@ -1,0 +1,69 @@
+Agentic AP Platform - Quick Start Guide
+========================================
+
+INSTALLATION COMPLETE!
+
+How to Run:
+-----------
+
+Option 1: Use the START.bat file
+   - Double-click START.bat
+   - This will open 2 command windows (backend & frontend)
+
+Option 2: Manual Start
+   
+   Backend:
+   1. Open CMD in 'backend' folder
+   2. Run: npm start
+   3. Backend runs on http://localhost:5000
+
+   Frontend:
+   1. Open CMD in 'frontend' folder  
+   2. Run: npm run dev
+   3. Frontend runs on http://localhost:3000
+
+Access Application:
+------------------
+Open browser: http://localhost:3000
+
+Features to Test:
+----------------
+1. Dashboard - View statistics and charts
+2. Invoice Upload - Drag & drop files (PDF/PNG/JPG)
+3. Invoices - See list with auto-updating status
+4. Vendors - Add, edit, delete vendors
+5. Vendor Dashboard - Analytics charts
+6. Notifications - Click bell icon in top-right
+7. Settings - Change theme, configure settings
+8. Dark Mode - Click moon/sun icon in top-right
+
+API Endpoints:
+-------------
+GET  /api/invoices
+POST /api/invoices
+GET  /api/vendors
+POST /api/vendors
+GET  /api/dashboard
+GET  /api/notifications
+
+Tech Stack:
+----------
+Frontend: React + TypeScript + Vite + Tailwind + TanStack Query
+Backend: Express.js + Multer + Mock Data
+
+Project Structure:
+-----------------
+frontend/src/
+  components/  - Reusable UI components
+  pages/       - Route pages
+  lib/         - API client & utilities
+  store/       - State management
+  types/       - TypeScript types
+
+backend/
+  data/        - Mock data & operations
+  routes/      - API endpoints
+  uploads/     - File storage
+  server.js    - Express server
+
+All fixed! No errors. Ready to use.
